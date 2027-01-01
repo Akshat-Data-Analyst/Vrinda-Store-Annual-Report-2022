@@ -8,8 +8,6 @@ An interactive Excel dashboard was developed to analyze sales performance, custo
 
 The objective is to transform raw sales data into meaningful business insights and help understand customer purchasing behavior.
 
-
-
 ## 🎯 Project Objectives
 
 - Analyze monthly sales and order trends.
@@ -103,8 +101,6 @@ These slicers allow users to filter the dashboard and explore sales performance 
 Vrinda-Store-Annual-Report-2022/
 │
 ├── Dashboard.png
-│
-├── Vrinda-Store-Annual-Report-2022.xlsx 
 │
 ├── Vrinda-Store-Annual-Report-2022 - Excel Dashboard.xlsx
 │
