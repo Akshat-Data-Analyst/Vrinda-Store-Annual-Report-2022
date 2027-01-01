@@ -7,7 +7,6 @@ This project focuses on analyzing Vrinda Store's annual sales data for the year 
 An interactive Excel dashboard was developed to analyze sales performance, customer demographics, order status, top-performing states, and sales channel distribution.
 
 The objective is to transform raw sales data into meaningful business insights and help understand customer purchasing behavior.
-The main objective of this project is to understand business performance through data analysis and interactive Excel dashboards, helping businesses make better data-driven decisions.
 
 
 
