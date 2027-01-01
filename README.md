@@ -29,7 +29,9 @@ The objective is to transform raw sales data into meaningful business insights a
   
 ## 📊 Dashboard Preview
 
-![Vrinda Store Annual Report 2022](Dashboard.png)
+<p align="center">
+  <img src="./Dashboard.png" alt="Vrinda Store Annual Report 2022 Dashboard" width="100%">
+</p>
 
 ## 📊 Dashboard Analysis
 
