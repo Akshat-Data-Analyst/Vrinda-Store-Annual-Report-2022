@@ -104,7 +104,9 @@ Vrinda-Store-Annual-Report-2022/
 │
 ├── Dashboard.png
 │
-├──Vrinda_Store_Annual_Report_2022.xlsx 
+├── Vrinda-Store-Annual-Report-2022.xlsx 
+│
+├── Vrinda-Store-Annual-Report-2022 - Excel Dashboard.xlsx
 │
 └── README.md
 ```
@@ -123,13 +125,5 @@ Through this project, I gained practical experience in:
 ## 👨‍💻 Author
 
 Akshat Jain
-
-Aspiring Data Analyst
-
-Technical Skills:
-- Microsoft Excel
-- SQL
-- Python
-- Power BI
-
-GitHub: Akshat-Data-Analyst
+[GitHub](Akshat-Data-Analyst)
+[LinkedIn](linkedin.com/in/akshat-jain-a36a7b28b)
